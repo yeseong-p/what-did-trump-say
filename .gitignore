@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.cache/
+.env
+*.egg-info/
+dist/
+build/
+.omc/
+start.bat
+dashboard.html
